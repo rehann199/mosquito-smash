@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 606" role="img" aria-labelledby="t d">
+  <title id="t">Mosquito Smash Slingshot system overview</title>
+  <desc id="d">Layers: Screens, Flame game, Game logic, Storage. Connected: Firebase, Store And Ads, Device.</desc>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #eef4f8; }
+    .h { font-size: 26px; font-weight: 700; }
+    .k { font-size: 13px; fill: #f7c531; letter-spacing: 1.5px; font-weight: 700; }
+    .b { font-size: 17px; font-weight: 600; }
+    .s { font-size: 14px; fill: #b9c8d4; }
+  </style>
+  <rect width="1200" height="606" rx="16" fill="#1b1242"/>
+  <text x="40" y="52" class="h">Mosquito Smash Slingshot: system overview</text>
+  <text x="40" y="78" class="s">Conceptual view. Names describe responsibilities, not production identifiers.</text>
+  <rect x="40" y="110" width="640" height="376" rx="12" fill="#2a1c60" stroke="#f7c531" stroke-width="2"/>
+  <text x="60" y="140" class="k">PLATFORM: ANDROID</text>
+  <rect x="60" y="156" width="600" height="66" rx="8" fill="#1b1242" stroke="#f7c531" stroke-opacity="0.5"/>
+  <text x="76" y="183" class="b">Screens</text>
+  <text x="76" y="206" class="s">World map, level, endless, daily, shop</text>
+  <rect x="60" y="234" width="600" height="66" rx="8" fill="#1b1242" stroke="#f7c531" stroke-opacity="0.5"/>
+  <text x="76" y="261" class="b">Flame game</text>
+  <text x="76" y="284" class="s">Rendering, input and effects</text>
+  <rect x="60" y="312" width="600" height="66" rx="8" fill="#1b1242" stroke="#f7c531" stroke-opacity="0.5"/>
+  <text x="76" y="339" class="b">Game logic</text>
+  <text x="76" y="362" class="s">Seeded levels, fliers, hits, scoring</text>
+  <rect x="60" y="390" width="600" height="66" rx="8" fill="#1b1242" stroke="#f7c531" stroke-opacity="0.5"/>
+  <text x="76" y="417" class="b">Storage</text>
+  <text x="76" y="440" class="s">Stars, scores and settings</text>
+  <rect x="740" y="110" width="420" height="108" rx="12" fill="#2a1c60" stroke="#f7c531" stroke-width="1.5"/>
+  <text x="760" y="140" class="k">FIREBASE</text>
+  <text x="760" y="168" class="s">Leaderboard mirror</text>
+  <text x="760" y="194" class="s">Analytics and crash reports</text>
+  <path d="M680 164 H736" stroke="#f7c531" stroke-width="2"/>
+  <circle cx="736" cy="164" r="4" fill="#f7c531"/>
+  <rect x="740" y="234" width="420" height="108" rx="12" fill="#2a1c60" stroke="#f7c531" stroke-width="1.5"/>
+  <text x="760" y="264" class="k">STORE AND ADS</text>
+  <text x="760" y="292" class="s">Play Billing purchases</text>
+  <text x="760" y="318" class="s">Ad mediation</text>
+  <path d="M680 288 H736" stroke="#f7c531" stroke-width="2"/>
+  <circle cx="736" cy="288" r="4" fill="#f7c531"/>
+  <rect x="740" y="358" width="420" height="108" rx="12" fill="#2a1c60" stroke="#f7c531" stroke-width="1.5"/>
+  <text x="760" y="388" class="k">DEVICE</text>
+  <text x="760" y="416" class="s">Touch input</text>
+  <text x="760" y="442" class="s">Sound and music</text>
+  <path d="M680 412 H736" stroke="#f7c531" stroke-width="2"/>
+  <circle cx="736" cy="412" r="4" fill="#f7c531"/>
+  <text x="40" y="520" class="k">MAIN FLOW</text>
+  <rect x="40" y="534" width="259" height="50" rx="8" fill="#2a1c60" stroke="#f7c531" stroke-opacity="0.7"/>
+  <text x="170" y="565" text-anchor="middle" class="s">Level number</text>
+  <path d="M305 553 l12 6 l-12 6 z" fill="#f7c531"/>
+  <rect x="327" y="534" width="259" height="50" rx="8" fill="#2a1c60" stroke="#f7c531" stroke-opacity="0.7"/>
+  <text x="456" y="565" text-anchor="middle" class="s">Seeded generator</text>
+  <path d="M592 553 l12 6 l-12 6 z" fill="#f7c531"/>
+  <rect x="614" y="534" width="259" height="50" rx="8" fill="#2a1c60" stroke="#f7c531" stroke-opacity="0.7"/>
+  <text x="744" y="565" text-anchor="middle" class="s">Play</text>
+  <path d="M879 553 l12 6 l-12 6 z" fill="#f7c531"/>
+  <rect x="901" y="534" width="259" height="50" rx="8" fill="#2a1c60" stroke="#f7c531" stroke-opacity="0.7"/>
+  <text x="1030" y="565" text-anchor="middle" class="s">Stars saved</text>
+</svg>
